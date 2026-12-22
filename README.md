@@ -6,7 +6,7 @@ I’m Siraeva Gulnara @PaslenAmari.
 
 
 
-- :mortar_board: Studying for a master's degree on a program Big Data and Machine Learning in ITMO University. Fluent in English.
+- :mortar_board: Defended master's degree on a program Big Data and Machine Learning in ITMO University. Fluent in English.
 
 
 
